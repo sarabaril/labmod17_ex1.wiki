@@ -1,20 +1,20 @@
 # **MODELLAZIONE DI UN OGGETTO: BORRACCIA**
 ## **1. Disposizione delle foto**
 ### Realizzare tre foto dell'oggetto evidenziando i tre punti di vista principali (dall'alto, frontale e laterale) e disporre le immagini nel programma secondo i tre piani:
-https://raw.githubusercontent.com/sarabaril/labmod17_ex1/master/img/tutorial/1)disposizione%20foto1.jpg
+![](https://github.com/sarabaril/labmod17_ex1/blob/master/img/tutorial/1_disposizione%20foto1.jpg?raw=true)
 
 ### Congelare le tre foto per evitare spostamenti durante la modellazione dell'oggetto:
-https://raw.githubusercontent.com/sarabaril/labmod17_ex1/master/img/tutorial/1)disposizione%20foto3.jpg
+![](https://github.com/sarabaril/labmod17_ex1/blob/master/img/tutorial/1_disposizione%20foto3.jpg?raw=true)
 
 ## **2. Modellazione del corpo della borraccia**
 ### Dopo aver impostato come modalità di visualizzazione "_Hidden Line_", creare il solido di partenza per la modellazione del corpo della borraccia, utilizzando il cilindro:
-https://raw.githubusercontent.com/sarabaril/labmod17_ex1/master/img/tutorial/2)solido%20di%20partenza.jpg
+![](https://github.com/sarabaril/labmod17_ex1/blob/master/img/tutorial/2_solido%20di%20partenza.jpg?raw=true)
 
 ### Applicare al solido il comando "_Edit Poly_" e quindi modificare l'oggetto attraverso l'aggiunta e la modifica dei loop, seguendo la forma dell'immagine di riferimento:
-https://raw.githubusercontent.com/sarabaril/labmod17_ex1/master/img/tutorial/3)sviluppo%20delle%20curve%20tramite%20loop2.jpg
+![](https://github.com/sarabaril/labmod17_ex1/blob/master/img/tutorial/3_sviluppo%20delle%20curve%20tramite%20loop2.jpg?raw=true)
 
 ### Utilizzare un maggiore numero di loop nelle curve dell'oggetto, per conferire maggiore somiglianza rispetto alle forme originali:
-https://raw.githubusercontent.com/sarabaril/labmod17_ex1/master/img/tutorial/3)sviluppo%20delle%20curve%20tramite%20loop6.jpg
+![](https://github.com/sarabaril/labmod17_ex1/blob/master/img/tutorial/3_sviluppo%20delle%20curve%20tramite%20loop6.jpg?raw=true)
 
 ### Applicare il comando "_TurboSmooth_", un modificatore che permette di ottenere superfici morbide da oggetti poligonali, in questo caso il nostro cilindro:
 https://raw.githubusercontent.com/sarabaril/labmod17_ex1/master/img/tutorial/4)turbosmooth.jpg
